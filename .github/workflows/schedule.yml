@@ -3,14 +3,15 @@ name: Alpaca Paper Trader
 
 on:
   schedule:
-    # Every 2 hours starting at market open (Houston time)
+    # Every 2 hours during the trading day (Houston time)
     - cron: "30 8,10,12,14 * * 1-5"
       timezone: "America/Chicago"
 
-    # Additional run at 3:35 PM Houston time
+    # Final run at 3:35 PM Houston time
     - cron: "35 15 * * 1-5"
       timezone: "America/Chicago"
 
+  # Allow manual testing
   workflow_dispatch:
     inputs:
       dry_run:
@@ -19,9 +20,11 @@ on:
         type: boolean
         default: true
 
+# Allow saving trading state and logs
 permissions:
   contents: write
 
+# Prevent overlapping trading cycles
 concurrency:
   group: alpaca-paper-trader
   cancel-in-progress: false
@@ -32,47 +35,61 @@ jobs:
     timeout-minutes: 15
 
     steps:
+      # 1. Download repository
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
+      # 2. Install Python
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v6
         with:
           python-version: "3.11"
 
+      # 3. Install dependencies
       - name: Install dependencies
         run: |
           python -m pip install --upgrade pip
           pip install alpaca-py pandas numpy mlxtend matplotlib
 
+      # 4. Run manual dry test
       - name: Run dry test
         if: github.event_name == 'workflow_dispatch' && inputs.dry_run
-        working-directory: Apriori-Stock-Model-main/Stock Linear Regression
+        working-directory: Stock Linear Regression
         env:
           ALPACA_API_KEY: ${{ secrets.ALPACA_API_KEY }}
           ALPACA_SECRET_KEY: ${{ secrets.ALPACA_SECRET_KEY }}
-        run: python alpaca_trader.py run --dry-run
+        run: |
+          python alpaca_trader.py run --dry-run
 
+      # 5. Run actual scheduled paper trading
       - name: Run paper trader
         if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && !inputs.dry_run)
-        working-directory: Apriori-Stock-Model-main/Stock Linear Regression
+        working-directory: Stock Linear Regression
         env:
           ALPACA_API_KEY: ${{ secrets.ALPACA_API_KEY }}
           ALPACA_SECRET_KEY: ${{ secrets.ALPACA_SECRET_KEY }}
-        run: python alpaca_trader.py run
+        run: |
+          python alpaca_trader.py run
 
+      # 6. Save state and logs between runs
       - name: Save trading state and logs
         if: always()
         run: |
+          mkdir -p "Stock Linear Regression/state"
+          mkdir -p "Stock Linear Regression/logs"
+
+          touch "Stock Linear Regression/state/.gitkeep"
+          touch "Stock Linear Regression/logs/.gitkeep"
+
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          git add -f "Apriori-Stock-Model-main/Stock Linear Regression/state"
-          git add -f "Apriori-Stock-Model-main/Stock Linear Regression/logs"
+          git add -f "Stock Linear Regression/state"
+          git add -f "Stock Linear Regression/logs"
 
           if ! git diff --cached --quiet; then
             git commit -m "Update Alpaca trading state and logs"
-            git push
+            git push origin "HEAD:${GITHUB_REF_NAME}"
           else
-            echo "No changes to save."
+            echo "No state or log changes to save."
           fi
