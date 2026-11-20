@@ -32,6 +32,9 @@ concurrency:
 jobs:
   trade:
     runs-on: ubuntu-latest
+
+    environment:
+      name: "Aprioiri Alpaca Keys Enviroment"
     timeout-minutes: 15
 
     steps:
