@@ -1,0 +1,7 @@
+DIAGNOSTICS
+======================================================================
+[WARN] THIN_SYMBOLS: Very little data for {'PSX': 455}. Rules involving these symbols are mostly noise and cross-symbol features lose coverage.
+    what to try: Collect more history for these symbols or drop them.
+
+[WARN] NO_EDGE_OUT_OF_SAMPLE: Test trades averaged -0.035% net per trade (win rate 46.5%). Rules looked good in validation (+0.046%) but did not hold up: classic overfitting / no real signal.
+    what to try: Do not trade this. Add data/features, longer horizon, or walk-forward testing.

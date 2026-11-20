@@ -1,0 +1,3 @@
+DIAGNOSTICS
+======================================================================
+[ERROR] DATA_PROBLEM: Table 'model_data' not found. Tables in this DB: []

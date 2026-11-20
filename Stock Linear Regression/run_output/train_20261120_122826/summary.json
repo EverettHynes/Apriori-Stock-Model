@@ -1,0 +1,26 @@
+{
+  "status": "FAILED",
+  "runtime_sec": 0.0,
+  "diagnostics": [
+    {
+      "level": "ERROR",
+      "code": "DATA_PROBLEM",
+      "message": "Table 'model_data' not found. Tables in this DB: []",
+      "fix": null
+    }
+  ],
+  "command": "train",
+  "args": {
+    "cmd": "train",
+    "db": "stock_model_data.db",
+    "model": "apriori_model.json",
+    "outdir": "run_output",
+    "verbose": false,
+    "move_threshold": null,
+    "cost": null,
+    "min_support": null,
+    "min_confidence": null,
+    "min_lift": null,
+    "top_k": null
+  }
+}

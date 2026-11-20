@@ -1,0 +1,73 @@
+12:29:51 | INFO    | ===== RUN START | command: train | folder: run_output\train_20261120_122951 =====
+12:29:51 | INFO    | --- STEP 1/7: Load database and check data ---
+12:29:52 | INFO    | Loaded 44,644 rows from model_data
+12:29:52 | INFO    | Rows per symbol: {'SLB': 16315, 'AAPL': 16207, 'HAL': 6891, 'COP': 4776, 'PSX': 455}
+12:29:52 | WARNING | [THIN_SYMBOLS] Very little data for {'PSX': 455}. Rules involving these symbols are mostly noise and cross-symbol features lose coverage.
+          -> WHAT TO TRY: Collect more history for these symbols or drop them.
+12:29:52 | INFO    | Date range: 2025-01-02 15:00:00+00:00 -> 2025-12-31 20:40:00+00:00
+12:29:52 | INFO    | STEP 1/7 OK: Load database and check data  (0.2s)
+12:29:52 | INFO    | --- STEP 2/7: Build features ---
+12:29:52 | INFO    |    feature recent_return_pct    0.0% missing
+12:29:52 | INFO    |    feature range_pct            0.0% missing
+12:29:52 | INFO    |    feature rel_volume           0.2% missing
+12:29:52 | INFO    |    feature mom_1h              27.7% missing
+12:29:52 | INFO    |    feature day_ret              0.0% missing
+12:29:52 | INFO    |    feature rel_strength         0.5% missing
+12:29:52 | INFO    |    feature mkt_day_ret          0.5% missing
+12:29:52 | INFO    | STEP 2/7 OK: Build features  (0.1s)
+12:29:52 | INFO    | --- STEP 3/7: Split by time (train/valid/test) and discretize ---
+12:29:52 | INFO    |    train  25,849 bars  2025-01-02 -> 2025-08-11
+12:29:52 | INFO    |    valid   8,968 bars  2025-08-11 -> 2025-10-21
+12:29:52 | INFO    |    test    9,797 bars  2025-10-21 -> 2025-12-31
+12:29:52 | INFO    | STEP 3/7 OK: Split by time (train/valid/test) and discretize  (0.1s)
+12:29:52 | INFO    | --- STEP 4/7: Mine association rules (Apriori) ---
+12:29:52 | INFO    | Train base rates: UP 37.3%  DOWN 37.7%
+12:29:55 | INFO    | Apriori found 12,372 frequent itemsets
+12:29:56 | INFO    |    lift >= 1.15                         3741 ->    377   (best seen: max lift 1.51)
+12:29:56 | INFO    |    confidence >= 0.4                     377 ->    377   (best seen: max conf 0.57)
+12:29:56 | INFO    |    matches >= 60 train bars              377 ->    377   (best seen: max matches 5170)
+12:29:56 | INFO    | STEP 4/7 OK: Mine association rules (Apriori)  (3.6s)
+12:29:56 | INFO    | --- STEP 5/7: Validate rules on the next slice of time ---
+12:29:56 | INFO    |    fires often enough in validation      377 ->    375
+12:29:56 | INFO    |    profitable after costs in validation    375 ->    111
+12:29:56 | INFO    | Rules surviving all filters: 111
+12:29:56 | INFO    | STEP 5/7 OK: Validate rules on the next slice of time  (0.1s)
+12:29:56 | INFO    | --- STEP 6/7: Backtest on untouched test period ---
+12:29:56 | INFO    | TEST: 9797 bars | bars matching a long rule: 2489 | short rule: 3135 | both: 1016 | trades taken (top-2 per timestamp): 3709
+12:29:56 | INFO    | TEST  stats : {'trades': 3709, 'win_rate': 0.4650849285521704, 'avg_net_pct': -0.03530030084188485, 'sum_net_pct': -130.92881582255092}
+12:29:56 | INFO    | TRAIN stats : {'trades': 11501, 'win_rate': 0.49813059733936177, 'avg_net_pct': -0.009099617728054867, 'sum_net_pct': -104.65470349035903}
+12:29:56 | INFO    | TEST baseline mean 30m return of ALL bars: +0.0043%
+12:29:56 | INFO    | Avg rule edge: validation +0.046%  ->  test -0.052%
+12:29:56 | WARNING | [NO_EDGE_OUT_OF_SAMPLE] Test trades averaged -0.035% net per trade (win rate 46.5%). Rules looked good in validation (+0.046%) but did not hold up: classic overfitting / no real signal.
+          -> WHAT TO TRY: Do not trade this. Add data/features, longer horizon, or walk-forward testing.
+12:29:56 | INFO    | STEP 6/7 OK: Backtest on untouched test period  (0.1s)
+12:29:56 | INFO    | --- STEP 7/7: Save model, tables and charts ---
+12:29:56 | INFO    | Model saved -> apriori_model.json (copy in run folder)
+12:29:56 | INFO    |    chart saved: 1_rule_funnel.png
+12:29:57 | INFO    |    chart saved: 2_equity_curve_test.png
+12:29:57 | INFO    |    chart saved: 3_trade_returns_test.png
+12:29:57 | INFO    |    chart saved: 4_rule_stability.png
+12:29:58 | INFO    |    chart saved: 5_feature_bins_train.png
+12:29:58 | INFO    | Top rules (by validation net return):
+12:29:58 | INFO    |    [short] conf=0.44 lift=1.17 valid=+0.191% test=-0.122% (n=73)  IF range_pct=Q5of5 & rel_strength=Q2of5 & rel_volume=Q4of5
+12:29:58 | INFO    |    [short] conf=0.44 lift=1.17 valid=+0.174% test=-0.072% (n=178)  IF mkt_day_ret=Q5of5 & recent_return_pct=Q5of5 & rel_strength=Q5of5
+12:29:58 | INFO    |    [short] conf=0.46 lift=1.21 valid=+0.155% test=+0.029% (n=123)  IF range_pct=Q5of5 & recent_return_pct=Q1of5 & rel_strength=Q2of5
+12:29:58 | INFO    |    [short] conf=0.48 lift=1.26 valid=+0.132% test=-0.107% (n=143)  IF range_pct=Q5of5 & recent_return_pct=Q1of5 & tod=open
+12:29:58 | INFO    |    [long ] conf=0.43 lift=1.15 valid=+0.121% test=-0.151% (n=79)  IF mkt_day_ret=Q4of5 & recent_return_pct=Q5of5 & rel_strength=Q5of5
+12:29:58 | INFO    |    [long ] conf=0.45 lift=1.21 valid=+0.106% test=-0.027% (n=133)  IF day_ret=Q1of5 & mom_1h=Q1of5 & recent_return_pct=Q2of5
+12:29:58 | INFO    |    [short] conf=0.45 lift=1.18 valid=+0.105% test=-0.122% (n=138)  IF range_pct=Q5of5 & rel_volume=Q4of5 & tod=open
+12:29:58 | INFO    |    [short] conf=0.44 lift=1.18 valid=+0.102% test=-0.069% (n=96)  IF recent_return_pct=Q1of5 & rel_volume=Q4of5 & tod=open
+12:29:58 | INFO    | STEP 7/7 OK: Save model, tables and charts  (2.0s)
+12:29:58 | INFO    | Output folder: C:\Users\S1826670\Downloads\Stock Linear Regression\run_output\train_20261120_122951
+12:29:58 | INFO    |    - charts\1_rule_funnel.png
+12:29:58 | INFO    |    - charts\2_equity_curve_test.png
+12:29:58 | INFO    |    - charts\3_trade_returns_test.png
+12:29:58 | INFO    |    - charts\4_rule_stability.png
+12:29:58 | INFO    |    - charts\5_feature_bins_train.png
+12:29:58 | INFO    |    - diagnostics.txt
+12:29:58 | INFO    |    - model.json
+12:29:58 | INFO    |    - rules.csv
+12:29:58 | INFO    |    - run.log
+12:29:58 | INFO    |    - summary.json
+12:29:58 | INFO    |    - trades_test.csv
+12:29:58 | INFO    | ===== RUN COMPLETE | status: WARNINGS | 0 error(s), 2 warning(s) | 6.3s | 111 rules, 3709 test trades =====

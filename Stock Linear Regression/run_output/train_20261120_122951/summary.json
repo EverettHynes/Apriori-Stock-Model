@@ -1,0 +1,89 @@
+{
+  "status": "WARNINGS",
+  "runtime_sec": 6.3,
+  "diagnostics": [
+    {
+      "level": "WARN",
+      "code": "THIN_SYMBOLS",
+      "message": "Very little data for {'PSX': 455}. Rules involving these symbols are mostly noise and cross-symbol features lose coverage.",
+      "fix": "Collect more history for these symbols or drop them."
+    },
+    {
+      "level": "WARN",
+      "code": "NO_EDGE_OUT_OF_SAMPLE",
+      "message": "Test trades averaged -0.035% net per trade (win rate 46.5%). Rules looked good in validation (+0.046%) but did not hold up: classic overfitting / no real signal.",
+      "fix": "Do not trade this. Add data/features, longer horizon, or walk-forward testing."
+    }
+  ],
+  "command": "train",
+  "args": {
+    "cmd": "train",
+    "db": "stock_model_data.db",
+    "model": "apriori_model.json",
+    "outdir": "run_output",
+    "verbose": false,
+    "move_threshold": null,
+    "cost": null,
+    "min_support": null,
+    "min_confidence": null,
+    "min_lift": null,
+    "top_k": null
+  },
+  "funnel": [
+    {
+      "stage": "frequent itemsets",
+      "count": 12372,
+      "note": "min_support=0.004"
+    },
+    {
+      "stage": "rules that predict UP/DOWN",
+      "count": 3741,
+      "note": ""
+    },
+    {
+      "stage": "lift >= 1.15",
+      "count": 377,
+      "note": ""
+    },
+    {
+      "stage": "confidence >= 0.4",
+      "count": 377,
+      "note": ""
+    },
+    {
+      "stage": "matches >= 60 train bars",
+      "count": 377,
+      "note": ""
+    },
+    {
+      "stage": "fires >= 20x in validation",
+      "count": 375,
+      "note": ""
+    },
+    {
+      "stage": "profitable after costs in validation",
+      "count": 111,
+      "note": ""
+    }
+  ],
+  "n_rules": 111,
+  "train": {
+    "trades": 11501,
+    "win_rate": 0.49813059733936177,
+    "avg_net_pct": -0.009099617728054867,
+    "sum_net_pct": -104.65470349035903
+  },
+  "test": {
+    "trades": 3709,
+    "win_rate": 0.4650849285521704,
+    "avg_net_pct": -0.03530030084188485,
+    "sum_net_pct": -130.92881582255092
+  },
+  "settings": {
+    "move_threshold": 0.1,
+    "cost_pct": 0.03,
+    "use_symbol_items": false,
+    "top_k": 2,
+    "trained_at": "2026-11-20T12:29:56"
+  }
+}

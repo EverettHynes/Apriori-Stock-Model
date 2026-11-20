@@ -1,0 +1,9 @@
+12:28:26 | INFO    | ===== RUN START | command: train | folder: run_output\train_20261120_122826 =====
+12:28:26 | INFO    | --- STEP 1/7: Load database and check data ---
+12:28:26 | ERROR   | STEP 1/7 FAILED: Load database and check data
+12:28:26 | ERROR   | [DATA_PROBLEM] Table 'model_data' not found. Tables in this DB: []
+12:28:26 | INFO    | Output folder: C:\Users\S1826670\Downloads\Stock Linear Regression\run_output\train_20261120_122826
+12:28:26 | INFO    |    - diagnostics.txt
+12:28:26 | INFO    |    - run.log
+12:28:26 | INFO    |    - summary.json
+12:28:26 | INFO    | ===== RUN COMPLETE | status: FAILED | 1 error(s), 0 warning(s) | 0.0s | stopped early (data problem) =====

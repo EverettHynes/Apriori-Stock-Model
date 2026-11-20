@@ -1,0 +1,1484 @@
+{
+  "edges": {
+    "recent_return_pct": [
+      -0.3177526568884947,
+      -0.08457051558506143,
+      0.08512777309124755,
+      0.3022231325087368
+    ],
+    "range_pct": [
+      0.1057569234562382,
+      0.15101178236329565,
+      0.2064139354578848,
+      0.30621767719661
+    ],
+    "rel_volume": [
+      0.6164761811195528,
+      0.8683049121030044,
+      1.1477555451112536,
+      1.6292894601686123
+    ],
+    "mom_1h": [
+      -0.41149834279475384,
+      -0.1073089671092808,
+      0.12030915066250543,
+      0.3944680564027792
+    ],
+    "day_ret": [
+      -0.7148943988701294,
+      -0.14962444479238443,
+      0.18828970936905268,
+      0.7217361725140629
+    ],
+    "rel_strength": [
+      -0.7789302410497512,
+      -0.19899488109735852,
+      0.20210978136818325,
+      0.7661948199194004
+    ],
+    "mkt_day_ret": [
+      -0.5787942689206756,
+      -0.13651878975948217,
+      0.17737978427111015,
+      0.6172587201227001
+    ]
+  },
+  "rules": [
+    {
+      "antecedent": [
+        "range_pct=Q5of5"
+      ],
+      "side": "short",
+      "train_confidence": 0.4361702127659574,
+      "train_lift": 1.1581472860592945,
+      "valid_count": 1164,
+      "valid_mean_net": 0.00877477452517287,
+      "valid_win": 0.5025773195876289
+    },
+    {
+      "antecedent": [
+        "range_pct=Q5of5",
+        "recent_return_pct=Q1of5"
+      ],
+      "side": "short",
+      "train_confidence": 0.44621938232161873,
+      "train_lift": 1.184830489330408,
+      "valid_count": 426,
+      "valid_mean_net": 0.08045539225847989,
+      "valid_win": 0.5610328638497653
+    },
+    {
+      "antecedent": [
+        "mkt_day_ret=Q1of5",
+        "recent_return_pct=Q1of5"
+      ],
+      "side": "short",
+      "train_confidence": 0.4383634431455898,
+      "train_lift": 1.1639708928474937,
+      "valid_count": 481,
+      "valid_mean_net": 0.007472662073561966,
+      "valid_win": 0.5135135135135135
+    },
+    {
+      "antecedent": [
+        "range_pct=Q4of5",
+        "rel_volume=Q1of5"
+      ],
+      "side": "long",
+      "train_confidence": 0.43451463790446837,
+      "train_lift": 1.1645172498903684,
+      "valid_count": 162,
+      "valid_mean_net": 0.02894623947450372,
+      "valid_win": 0.5617283950617284
+    },
+    {
+      "antecedent": [
+        "range_pct=Q5of5",
+        "rel_strength=Q2of5"
+      ],
+      "side": "short",
+      "train_confidence": 0.444776119402985,
+      "train_lift": 1.1809982445246798,
+      "valid_count": 228,
+      "valid_mean_net": 0.06350902340097006,
+      "valid_win": 0.5526315789473685
+    },
+    {
+      "antecedent": [
+        "range_pct=Q5of5",
+        "tod=open"
+      ],
+      "side": "short",
+      "train_confidence": 0.4603097773475314,
+      "train_lift": 1.2222442151675748,
+      "valid_count": 610,
+      "valid_mean_net": 0.02655549483349163,
+      "valid_win": 0.5065573770491804
+    },
+    {
+      "antecedent": [
+        "day_ret=Q1of5",
+        "rel_strength=Q3of5"
+      ],
+      "side": "long",
+      "train_confidence": 0.47119341563786,
+      "train_lift": 1.2628178953678635,
+      "valid_count": 100,
+      "valid_mean_net": 0.046948139093730384,
+      "valid_win": 0.51
+    },
+    {
+      "antecedent": [
+        "day_ret=Q1of5",
+        "tod=open"
+      ],
+      "side": "short",
+      "train_confidence": 0.4681933842239186,
+      "train_lift": 1.2431772767133098,
+      "valid_count": 182,
+      "valid_mean_net": 0.049541576408465966,
+      "valid_win": 0.5659340659340659
+    },
+    {
+      "antecedent": [
+        "day_ret=Q2of5",
+        "mkt_day_ret=Q5of5"
+      ],
+      "side": "long",
+      "train_confidence": 0.4852941176470588,
+      "train_lift": 1.3006083615405726,
+      "valid_count": 107,
+      "valid_mean_net": 0.01357153850257181,
+      "valid_win": 0.514018691588785
+    },
+    {
+      "antecedent": [
+        "day_ret=Q4of5",
+        "tod=open"
+      ],
+      "side": "short",
+      "train_confidence": 0.4354704412989176,
+      "train_lift": 1.1562892077181017,
+      "valid_count": 443,
+      "valid_mean_net": 0.0001981157240946222,
+      "valid_win": 0.5191873589164786
+    },
+    {
+      "antecedent": [
+        "mkt_day_ret=Q1of5",
+        "rel_strength=Q3of5"
+      ],
+      "side": "long",
+      "train_confidence": 0.4447900466562986,
+      "train_lift": 1.1920557714897524,
+      "valid_count": 139,
+      "valid_mean_net": 0.03952965963674453,
+      "valid_win": 0.5323741007194245
+    },
+    {
+      "antecedent": [
+        "mkt_day_ret=Q1of5",
+        "tod=open"
+      ],
+      "side": "short",
+      "train_confidence": 0.45783132530120485,
+      "train_lift": 1.2156632694104617,
+      "valid_count": 193,
+      "valid_mean_net": 0.01172963211667182,
+      "valid_win": 0.5440414507772021
+    },
+    {
+      "antecedent": [
+        "mkt_day_ret=Q5of5",
+        "tod=open"
+      ],
+      "side": "short",
+      "train_confidence": 0.450632911392405,
+      "train_lift": 1.1965495764337213,
+      "valid_count": 88,
+      "valid_mean_net": 0.02928848802335169,
+      "valid_win": 0.5909090909090909
+    },
+    {
+      "antecedent": [
+        "day_ret=Q1of5",
+        "range_pct=Q3of5",
+        "recent_return_pct=Q1of5"
+      ],
+      "side": "long",
+      "train_confidence": 0.44347826086956527,
+      "train_lift": 1.1885401311785788,
+      "valid_count": 106,
+      "valid_mean_net": 0.003664959377557011,
+      "valid_win": 0.4339622641509434
+    },
+    {
+      "antecedent": [
+        "range_pct=Q3of5",
+        "recent_return_pct=Q1of5",
+        "rel_strength=Q1of5"
+      ],
+      "side": "long",
+      "train_confidence": 0.4529616724738676,
+      "train_lift": 1.213956067576672,
+      "valid_count": 82,
+      "valid_mean_net": 0.005981901519523414,
+      "valid_win": 0.4634146341463415
+    },
+    {
+      "antecedent": [
+        "range_pct=Q5of5",
+        "recent_return_pct=Q1of5",
+        "rel_volume=Q2of5"
+      ],
+      "side": "short",
+      "train_confidence": 0.46,
+      "train_lift": 1.221421674370827,
+      "valid_count": 39,
+      "valid_mean_net": 0.049408768823084225,
+      "valid_win": 0.48717948717948717
+    },
+    {
+      "antecedent": [
+        "range_pct=Q5of5",
+        "recent_return_pct=Q1of5",
+        "rel_volume=Q5of5"
+      ],
+      "side": "short",
+      "train_confidence": 0.45734265734265733,
+      "train_lift": 1.2143657267231998,
+      "valid_count": 228,
+      "valid_mean_net": 0.0697683867291491,
+      "valid_win": 0.5570175438596491
+    },
+    {
+      "antecedent": [
+        "day_ret=Q1of5",
+        "range_pct=Q5of5",
+        "recent_return_pct=Q1of5"
+      ],
+      "side": "short",
+      "train_confidence": 0.46609257265877285,
+      "train_lift": 1.2375990663232275,
+      "valid_count": 185,
+      "valid_mean_net": 0.031682133404768394,
+      "valid_win": 0.5567567567567567
+    },
+    {
+      "antecedent": [
+        "day_ret=Q3of5",
+        "range_pct=Q5of5",
+        "recent_return_pct=Q1of5"
+      ],
+      "side": "short",
+      "train_confidence": 0.4494773519163763,
+      "train_lift": 1.1934812603684037,
+      "valid_count": 83,
+      "valid_mean_net": 0.09693814233024509,
+      "valid_win": 0.5180722891566265
+    },
+    {
+      "antecedent": [
+        "range_pct=Q5of5",
+        "recent_return_pct=Q1of5",
+        "rel_strength=Q2of5"
+      ],
+      "side": "short",
+      "train_confidence": 0.45667447306791564,
+      "train_lift": 1.212591520732671,
+      "valid_count": 108,
+      "valid_mean_net": 0.15475051313017532,
+      "valid_win": 0.6388888888888888
+    },
+    {
+      "antecedent": [
+        "range_pct=Q5of5",
+        "recent_return_pct=Q1of5",
+        "rel_strength=Q5of5"
+      ],
+      "side": "short",
+      "train_confidence": 0.4875444839857651,
+      "train_lift": 1.2945595651307695,
+      "valid_count": 35,
+      "valid_mean_net": 0.03187848359991955,
+      "valid_win": 0.45714285714285713
+    },
+    {
+      "antecedent": [
+        "mkt_day_ret=Q1of5",
+        "range_pct=Q5of5",
+        "recent_return_pct=Q1of5"
+      ],
+      "side": "short",
+      "train_confidence": 0.4720638540478905,
+      "train_lift": 1.253454397872,
+      "valid_count": 161,
+      "valid_mean_net": 0.029032362824976343,
+      "valid_win": 0.5341614906832298
+    },
+    {
+      "antecedent": [
+        "mkt_day_ret=Q3of5",
+        "range_pct=Q5of5",
+        "recent_return_pct=Q1of5"
+      ],
+      "side": "short",
+      "train_confidence": 0.4393063583815029,
+      "train_lift": 1.1664745822088822,
+      "valid_count": 111,
+      "valid_mean_net": 0.07508344746699414,
+      "valid_win": 0.5225225225225225
+    },
+    {
+      "antecedent": [
+        "range_pct=Q5of5",
+        "recent_return_pct=Q1of5",
+        "tod=open"
+      ],
+      "side": "short",
+      "train_confidence": 0.47540983606557374,
+      "train_lift": 1.2623388651729857,
+      "valid_count": 239,
+      "valid_mean_net": 0.13189871512745602,
+      "valid_win": 0.6108786610878661
+    },
+    {
+      "antecedent": [
+        "mkt_day_ret=Q1of5",
+        "recent_return_pct=Q1of5",
+        "rel_volume=Q1of5"
+      ],
+      "side": "short",
+      "train_confidence": 0.4461538461538462,
+      "train_lift": 1.184656473470033,
+      "valid_count": 35,
+      "valid_mean_net": 0.06755788637089764,
+      "valid_win": 0.7142857142857143
+    },
+    {
+      "antecedent": [
+        "mom_1h=Q1of5",
+        "recent_return_pct=Q1of5",
+        "rel_volume=Q2of5"
+      ],
+      "side": "long",
+      "train_confidence": 0.43142857142857144,
+      "train_lift": 1.1562464637487966,
+      "valid_count": 72,
+      "valid_mean_net": 0.016955539779787414,
+      "valid_win": 0.5555555555555556
+    },
+    {
+      "antecedent": [
+        "mkt_day_ret=Q1of5",
+        "recent_return_pct=Q1of5",
+        "rel_volume=Q2of5"
+      ],
+      "side": "short",
+      "train_confidence": 0.5015384615384615,
+      "train_lift": 1.331717277073209,
+      "valid_count": 73,
+      "valid_mean_net": 0.009095122494360758,
+      "valid_win": 0.547945205479452
+    },
+    {
+      "antecedent": [
+        "mom_1h=Q1of5",
+        "recent_return_pct=Q1of5",
+        "rel_volume=Q4of5"
+      ],
+      "side": "long",
+      "train_confidence": 0.43749999999999994,
+      "train_lift": 1.172518144116122,
+      "valid_count": 105,
+      "valid_mean_net": 0.038542224844011416,
+      "valid_win": 0.5333333333333333
+    },
+    {
+      "antecedent": [
+        "recent_return_pct=Q1of5",
+        "rel_volume=Q4of5",
+        "tod=open"
+      ],
+      "side": "short",
+      "train_confidence": 0.44267515923566875,
+      "train_lift": 1.1754196395565282,
+      "valid_count": 97,
+      "valid_mean_net": 0.10193092681575755,
+      "valid_win": 0.5360824742268041
+    },
+    {
+      "antecedent": [
+        "recent_return_pct=Q1of5",
+        "rel_strength=Q2of5",
+        "rel_volume=Q5of5"
+      ],
+      "side": "short",
+      "train_confidence": 0.44039735099337746,
+      "train_lift": 1.1693714561713213,
+      "valid_count": 120,
+      "valid_mean_net": 0.023152478403620218,
+      "valid_win": 0.4666666666666667
+    },
+    {
+      "antecedent": [
+        "day_ret=Q1of5",
+        "recent_return_pct=Q1of5",
+        "rel_strength=Q2of5"
+      ],
+      "side": "short",
+      "train_confidence": 0.4404040404040404,
+      "train_lift": 1.1693892183260441,
+      "valid_count": 158,
+      "valid_mean_net": 0.08217653446168785,
+      "valid_win": 0.5569620253164557
+    },
+    {
+      "antecedent": [
+        "day_ret=Q1of5",
+        "recent_return_pct=Q1of5",
+        "tod=open"
+      ],
+      "side": "short",
+      "train_confidence": 0.48012232415902145,
+      "train_lift": 1.2748517675589672,
+      "valid_count": 152,
+      "valid_mean_net": 0.06586971203210533,
+      "valid_win": 0.5921052631578947
+    },
+    {
+      "antecedent": [
+        "mkt_day_ret=Q1of5",
+        "recent_return_pct=Q1of5",
+        "rel_strength=Q2of5"
+      ],
+      "side": "short",
+      "train_confidence": 0.4661246612466125,
+      "train_lift": 1.2376842700116781,
+      "valid_count": 116,
+      "valid_mean_net": 0.09544469497445662,
+      "valid_win": 0.5775862068965517
+    },
+    {
+      "antecedent": [
+        "recent_return_pct=Q1of5",
+        "rel_strength=Q2of5",
+        "tod=open"
+      ],
+      "side": "short",
+      "train_confidence": 0.4569672131147541,
+      "train_lift": 1.213368822989551,
+      "valid_count": 179,
+      "valid_mean_net": 0.07122004969447249,
+      "valid_win": 0.5307262569832403
+    },
+    {
+      "antecedent": [
+        "mkt_day_ret=Q1of5",
+        "recent_return_pct=Q1of5",
+        "rel_strength=Q5of5"
+      ],
+      "side": "short",
+      "train_confidence": 0.4942196531791907,
+      "train_lift": 1.3122839049849924,
+      "valid_count": 84,
+      "valid_mean_net": 0.02410272189719853,
+      "valid_win": 0.5476190476190477
+    },
+    {
+      "antecedent": [
+        "mkt_day_ret=Q1of5",
+        "recent_return_pct=Q1of5",
+        "tod=open"
+      ],
+      "side": "short",
+      "train_confidence": 0.5022421524663678,
+      "train_lift": 1.3335857626197372,
+      "valid_count": 123,
+      "valid_mean_net": 0.037450878406340725,
+      "valid_win": 0.5691056910569106
+    },
+    {
+      "antecedent": [
+        "mkt_day_ret=Q1of5",
+        "recent_return_pct=Q1of5",
+        "tod=close"
+      ],
+      "side": "short",
+      "train_confidence": 0.452991452991453,
+      "train_lift": 1.202812128235857,
+      "valid_count": 27,
+      "valid_mean_net": 0.023863278020574367,
+      "valid_win": 0.48148148148148145
+    },
+    {
+      "antecedent": [
+        "range_pct=Q5of5",
+        "recent_return_pct=Q2of5",
+        "tod=mid"
+      ],
+      "side": "long",
+      "train_confidence": 0.45042492917847027,
+      "train_lift": 1.207157490340516,
+      "valid_count": 76,
+      "valid_mean_net": 0.06017742156546868,
+      "valid_win": 0.5131578947368421
+    },
+    {
+      "antecedent": [
+        "day_ret=Q1of5",
+        "mom_1h=Q1of5",
+        "recent_return_pct=Q2of5"
+      ],
+      "side": "long",
+      "train_confidence": 0.4521531100478469,
+      "train_lift": 1.2117890867420211,
+      "valid_count": 138,
+      "valid_mean_net": 0.10602617397817124,
+      "valid_win": 0.6086956521739131
+    },
+    {
+      "antecedent": [
+        "mkt_day_ret=Q1of5",
+        "mom_1h=Q1of5",
+        "recent_return_pct=Q2of5"
+      ],
+      "side": "long",
+      "train_confidence": 0.43007915567282323,
+      "train_lift": 1.152629973560063,
+      "valid_count": 108,
+      "valid_mean_net": 0.078388965864372,
+      "valid_win": 0.5925925925925926
+    },
+    {
+      "antecedent": [
+        "mkt_day_ret=Q5of5",
+        "mom_1h=Q5of5",
+        "recent_return_pct=Q4of5"
+      ],
+      "side": "short",
+      "train_confidence": 0.4408602150537635,
+      "train_lift": 1.1706004826835883,
+      "valid_count": 100,
+      "valid_mean_net": 0.013504832175916734,
+      "valid_win": 0.4
+    },
+    {
+      "antecedent": [
+        "mkt_day_ret=Q5of5",
+        "range_pct=Q2of5",
+        "recent_return_pct=Q5of5"
+      ],
+      "side": "short",
+      "train_confidence": 0.44715447154471544,
+      "train_lift": 1.1873133985577145,
+      "valid_count": 51,
+      "valid_mean_net": 0.034405933241268304,
+      "valid_win": 0.5098039215686274
+    },
+    {
+      "antecedent": [
+        "mkt_day_ret=Q4of5",
+        "range_pct=Q3of5",
+        "recent_return_pct=Q5of5"
+      ],
+      "side": "long",
+      "train_confidence": 0.44081632653061226,
+      "train_lift": 1.1814060367537373,
+      "valid_count": 93,
+      "valid_mean_net": 0.05171273563077577,
+      "valid_win": 0.5483870967741935
+    },
+    {
+      "antecedent": [
+        "mom_1h=Q5of5",
+        "range_pct=Q5of5",
+        "recent_return_pct=Q5of5"
+      ],
+      "side": "short",
+      "train_confidence": 0.4332784184514003,
+      "train_lift": 1.1504688072470721,
+      "valid_count": 94,
+      "valid_mean_net": 0.014973195231221247,
+      "valid_win": 0.5106382978723404
+    },
+    {
+      "antecedent": [
+        "day_ret=Q5of5",
+        "range_pct=Q5of5",
+        "recent_return_pct=Q5of5"
+      ],
+      "side": "short",
+      "train_confidence": 0.4375,
+      "train_lift": 1.1616782229070364,
+      "valid_count": 103,
+      "valid_mean_net": 0.04166381732115433,
+      "valid_win": 0.5436893203883495
+    },
+    {
+      "antecedent": [
+        "range_pct=Q5of5",
+        "recent_return_pct=Q5of5",
+        "rel_strength=Q3of5"
+      ],
+      "side": "long",
+      "train_confidence": 0.4486873508353222,
+      "train_lift": 1.202500708319569,
+      "valid_count": 98,
+      "valid_mean_net": 0.02331289174746012,
+      "valid_win": 0.5306122448979592
+    },
+    {
+      "antecedent": [
+        "mkt_day_ret=Q5of5",
+        "recent_return_pct=Q5of5",
+        "rel_volume=Q3of5"
+      ],
+      "side": "short",
+      "train_confidence": 0.44954128440366975,
+      "train_lift": 1.1936510180329183,
+      "valid_count": 53,
+      "valid_mean_net": 0.005413330980550454,
+      "valid_win": 0.5849056603773585
+    },
+    {
+      "antecedent": [
+        "recent_return_pct=Q5of5",
+        "rel_volume=Q5of5",
+        "tod=mid"
+      ],
+      "side": "short",
+      "train_confidence": 0.4363929146537842,
+      "train_lift": 1.1587386184782402,
+      "valid_count": 220,
+      "valid_mean_net": 0.012536059415939507,
+      "valid_win": 0.509090909090909
+    },
+    {
+      "antecedent": [
+        "mkt_day_ret=Q4of5",
+        "mom_1h=Q5of5",
+        "recent_return_pct=Q5of5"
+      ],
+      "side": "long",
+      "train_confidence": 0.43401015228426393,
+      "train_lift": 1.1631652075060588,
+      "valid_count": 149,
+      "valid_mean_net": 0.052115514757302694,
+      "valid_win": 0.5033557046979866
+    },
+    {
+      "antecedent": [
+        "mkt_day_ret=Q4of5",
+        "recent_return_pct=Q5of5",
+        "rel_strength=Q5of5"
+      ],
+      "side": "long",
+      "train_confidence": 0.43006993006993005,
+      "train_lift": 1.1526052485617027,
+      "valid_count": 113,
+      "valid_mean_net": 0.12069893273692989,
+      "valid_win": 0.584070796460177
+    },
+    {
+      "antecedent": [
+        "mkt_day_ret=Q5of5",
+        "recent_return_pct=Q5of5",
+        "rel_strength=Q5of5"
+      ],
+      "side": "short",
+      "train_confidence": 0.4389380530973451,
+      "train_lift": 1.1654966342591961,
+      "valid_count": 92,
+      "valid_mean_net": 0.17438616543324464,
+      "valid_win": 0.6195652173913043
+    },
+    {
+      "antecedent": [
+        "mkt_day_ret=Q5of5",
+        "recent_return_pct=Q5of5",
+        "tod=open"
+      ],
+      "side": "short",
+      "train_confidence": 0.4659498207885305,
+      "train_lift": 1.237220022348508,
+      "valid_count": 48,
+      "valid_mean_net": 0.045542014954041594,
+      "valid_win": 0.625
+    },
+    {
+      "antecedent": [
+        "range_pct=Q3of5",
+        "rel_strength=Q1of5",
+        "rel_volume=Q2of5"
+      ],
+      "side": "long",
+      "train_confidence": 0.4347826086956521,
+      "train_lift": 1.1652354227240964,
+      "valid_count": 47,
+      "valid_mean_net": 0.019625011249647155,
+      "valid_win": 0.48936170212765956
+    },
+    {
+      "antecedent": [
+        "day_ret=Q1of5",
+        "mom_1h=Q1of5",
+        "range_pct=Q3of5"
+      ],
+      "side": "long",
+      "train_confidence": 0.4376470588235294,
+      "train_lift": 1.1729122678620436,
+      "valid_count": 114,
+      "valid_mean_net": 0.09450463941508279,
+      "valid_win": 0.543859649122807
+    },
+    {
+      "antecedent": [
+        "day_ret=Q1of5",
+        "range_pct=Q3of5",
+        "rel_strength=Q1of5"
+      ],
+      "side": "long",
+      "train_confidence": 0.4302925989672977,
+      "train_lift": 1.1532020104412315,
+      "valid_count": 182,
+      "valid_mean_net": 0.00951203600199997,
+      "valid_win": 0.5
+    },
+    {
+      "antecedent": [
+        "mkt_day_ret=Q1of5",
+        "range_pct=Q3of5",
+        "rel_strength=Q1of5"
+      ],
+      "side": "long",
+      "train_confidence": 0.4521072796934865,
+      "train_lift": 1.2116662594916467,
+      "valid_count": 96,
+      "valid_mean_net": 0.0007024866807514574,
+      "valid_win": 0.46875
+    },
+    {
+      "antecedent": [
+        "range_pct=Q4of5",
+        "rel_volume=Q1of5",
+        "tod=mid"
+      ],
+      "side": "long",
+      "train_confidence": 0.45415778251599137,
+      "train_lift": 1.217161692094957,
+      "valid_count": 103,
+      "valid_mean_net": 0.013059861474501952,
+      "valid_win": 0.5339805825242718
+    },
+    {
+      "antecedent": [
+        "mkt_day_ret=Q4of5",
+        "range_pct=Q4of5",
+        "rel_volume=Q4of5"
+      ],
+      "side": "long",
+      "train_confidence": 0.44827586206896547,
+      "train_lift": 1.2013979013603617,
+      "valid_count": 53,
+      "valid_mean_net": 0.08732042386231934,
+      "valid_win": 0.6037735849056604
+    },
+    {
+      "antecedent": [
+        "day_ret=Q3of5",
+        "mkt_day_ret=Q3of5",
+        "range_pct=Q4of5"
+      ],
+      "side": "long",
+      "train_confidence": 0.4392712550607288,
+      "train_lift": 1.1772651811368355,
+      "valid_count": 150,
+      "valid_mean_net": 6.290280827158101e-05,
+      "valid_win": 0.5266666666666666
+    },
+    {
+      "antecedent": [
+        "mkt_day_ret=Q3of5",
+        "range_pct=Q4of5",
+        "rel_strength=Q3of5"
+      ],
+      "side": "long",
+      "train_confidence": 0.431924882629108,
+      "train_lift": 1.1575765983493844,
+      "valid_count": 146,
+      "valid_mean_net": 0.038171017042119636,
+      "valid_win": 0.547945205479452
+    },
+    {
+      "antecedent": [
+        "mkt_day_ret=Q4of5",
+        "range_pct=Q4of5",
+        "rel_strength=Q3of5"
+      ],
+      "side": "short",
+      "train_confidence": 0.49082568807339455,
+      "train_lift": 1.3032720298930842,
+      "valid_count": 65,
+      "valid_mean_net": 0.04494197093628838,
+      "valid_win": 0.5076923076923077
+    },
+    {
+      "antecedent": [
+        "range_pct=Q4of5",
+        "rel_strength=Q4of5",
+        "tod=mid"
+      ],
+      "side": "long",
+      "train_confidence": 0.4446280991735538,
+      "train_lift": 1.1916217455196674,
+      "valid_count": 202,
+      "valid_mean_net": 0.0006367795914880389,
+      "valid_win": 0.5
+    },
+    {
+      "antecedent": [
+        "mkt_day_ret=Q3of5",
+        "range_pct=Q4of5",
+        "tod=open"
+      ],
+      "side": "long",
+      "train_confidence": 0.4294975688816856,
+      "train_lift": 1.1510712968400925,
+      "valid_count": 210,
+      "valid_mean_net": 0.011093066297758084,
+      "valid_win": 0.5285714285714286
+    },
+    {
+      "antecedent": [
+        "range_pct=Q5of5",
+        "rel_volume=Q2of5",
+        "tod=open"
+      ],
+      "side": "short",
+      "train_confidence": 0.46874999999999994,
+      "train_lift": 1.2446552388289676,
+      "valid_count": 66,
+      "valid_mean_net": 0.04712248510628766,
+      "valid_win": 0.48484848484848486
+    },
+    {
+      "antecedent": [
+        "range_pct=Q5of5",
+        "rel_volume=Q2of5",
+        "tod=mid"
+      ],
+      "side": "long",
+      "train_confidence": 0.4508928571428571,
+      "train_lift": 1.2084115566911056,
+      "valid_count": 51,
+      "valid_mean_net": 0.06611581823390744,
+      "valid_win": 0.5490196078431373
+    },
+    {
+      "antecedent": [
+        "day_ret=Q1of5",
+        "range_pct=Q5of5",
+        "rel_volume=Q4of5"
+      ],
+      "side": "short",
+      "train_confidence": 0.4380952380952381,
+      "train_lift": 1.1632587374960257,
+      "valid_count": 55,
+      "valid_mean_net": 0.08299844770085874,
+      "valid_win": 0.6363636363636364
+    },
+    {
+      "antecedent": [
+        "range_pct=Q5of5",
+        "rel_strength=Q2of5",
+        "rel_volume=Q4of5"
+      ],
+      "side": "short",
+      "train_confidence": 0.4411764705882353,
+      "train_lift": 1.1714402247802047,
+      "valid_count": 52,
+      "valid_mean_net": 0.19072760301581793,
+      "valid_win": 0.7115384615384616
+    },
+    {
+      "antecedent": [
+        "mkt_day_ret=Q1of5",
+        "range_pct=Q5of5",
+        "rel_volume=Q4of5"
+      ],
+      "side": "short",
+      "train_confidence": 0.4492307692307692,
+      "train_lift": 1.1928265181146536,
+      "valid_count": 53,
+      "valid_mean_net": 0.05406447890605263,
+      "valid_win": 0.5660377358490566
+    },
+    {
+      "antecedent": [
+        "range_pct=Q5of5",
+        "rel_volume=Q4of5",
+        "tod=open"
+      ],
+      "side": "short",
+      "train_confidence": 0.4451901565995526,
+      "train_lift": 1.1820976227983395,
+      "valid_count": 109,
+      "valid_mean_net": 0.105406586437419,
+      "valid_win": 0.5596330275229358
+    },
+    {
+      "antecedent": [
+        "range_pct=Q5of5",
+        "rel_strength=Q2of5",
+        "rel_volume=Q5of5"
+      ],
+      "side": "short",
+      "train_confidence": 0.43749999999999994,
+      "train_lift": 1.1616782229070364,
+      "valid_count": 95,
+      "valid_mean_net": 0.026531373245874925,
+      "valid_win": 0.5052631578947369
+    },
+    {
+      "antecedent": [
+        "range_pct=Q5of5",
+        "rel_strength=Q4of5",
+        "rel_volume=Q5of5"
+      ],
+      "side": "short",
+      "train_confidence": 0.44159544159544156,
+      "train_lift": 1.1725527036261498,
+      "valid_count": 97,
+      "valid_mean_net": 0.05596685039542014,
+      "valid_win": 0.5670103092783505
+    },
+    {
+      "antecedent": [
+        "mkt_day_ret=Q2of5",
+        "range_pct=Q5of5",
+        "rel_volume=Q5of5"
+      ],
+      "side": "short",
+      "train_confidence": 0.44814814814814813,
+      "train_lift": 1.1899518727767315,
+      "valid_count": 115,
+      "valid_mean_net": 0.07422765218477174,
+      "valid_win": 0.6260869565217392
+    },
+    {
+      "antecedent": [
+        "range_pct=Q5of5",
+        "rel_volume=Q5of5",
+        "tod=open"
+      ],
+      "side": "short",
+      "train_confidence": 0.43735763097949887,
+      "train_lift": 1.1613001954996474,
+      "valid_count": 324,
+      "valid_mean_net": 0.01458510323048596,
+      "valid_win": 0.5092592592592593
+    },
+    {
+      "antecedent": [
+        "day_ret=Q1of5",
+        "range_pct=Q5of5",
+        "rel_strength=Q2of5"
+      ],
+      "side": "short",
+      "train_confidence": 0.4956521739130435,
+      "train_lift": 1.3160876264487171,
+      "valid_count": 88,
+      "valid_mean_net": 0.09420169773845294,
+      "valid_win": 0.5909090909090909
+    },
+    {
+      "antecedent": [
+        "day_ret=Q1of5",
+        "range_pct=Q5of5",
+        "tod=open"
+      ],
+      "side": "short",
+      "train_confidence": 0.5394736842105263,
+      "train_lift": 1.432445327494391,
+      "valid_count": 99,
+      "valid_mean_net": 0.07852997332753145,
+      "valid_win": 0.6262626262626263
+    },
+    {
+      "antecedent": [
+        "day_ret=Q3of5",
+        "range_pct=Q5of5",
+        "tod=open"
+      ],
+      "side": "short",
+      "train_confidence": 0.4368340943683409,
+      "train_lift": 1.1599100673166147,
+      "valid_count": 210,
+      "valid_mean_net": 0.017326885285620534,
+      "valid_win": 0.46190476190476193
+    },
+    {
+      "antecedent": [
+        "day_ret=Q4of5",
+        "range_pct=Q5of5",
+        "tod=mid"
+      ],
+      "side": "long",
+      "train_confidence": 0.4534883720930233,
+      "train_lift": 1.215367644399436,
+      "valid_count": 79,
+      "valid_mean_net": 0.041570199372539224,
+      "valid_win": 0.45569620253164556
+    },
+    {
+      "antecedent": [
+        "mkt_day_ret=Q1of5",
+        "range_pct=Q5of5",
+        "rel_strength=Q2of5"
+      ],
+      "side": "short",
+      "train_confidence": 0.49466192170818507,
+      "train_lift": 1.3134582449137007,
+      "valid_count": 64,
+      "valid_mean_net": 0.054853092964954955,
+      "valid_win": 0.5625
+    },
+    {
+      "antecedent": [
+        "range_pct=Q5of5",
+        "rel_strength=Q2of5",
+        "tod=open"
+      ],
+      "side": "short",
+      "train_confidence": 0.46420323325635104,
+      "train_lift": 1.2325823704615735,
+      "valid_count": 140,
+      "valid_mean_net": 0.09735265785597336,
+      "valid_win": 0.5571428571428572
+    },
+    {
+      "antecedent": [
+        "mkt_day_ret=Q4of5",
+        "range_pct=Q5of5",
+        "rel_strength=Q4of5"
+      ],
+      "side": "short",
+      "train_confidence": 0.452,
+      "train_lift": 1.2001795582948125,
+      "valid_count": 64,
+      "valid_mean_net": 0.06378480718184258,
+      "valid_win": 0.53125
+    },
+    {
+      "antecedent": [
+        "mkt_day_ret=Q1of5",
+        "range_pct=Q5of5",
+        "rel_strength=Q5of5"
+      ],
+      "side": "short",
+      "train_confidence": 0.5404040404040404,
+      "train_lift": 1.4349156692762242,
+      "valid_count": 35,
+      "valid_mean_net": 0.006698939636678759,
+      "valid_win": 0.45714285714285713
+    },
+    {
+      "antecedent": [
+        "range_pct=Q5of5",
+        "rel_strength=Q5of5",
+        "tod=mid"
+      ],
+      "side": "short",
+      "train_confidence": 0.4354194407456724,
+      "train_lift": 1.1561537877591048,
+      "valid_count": 139,
+      "valid_mean_net": 0.028065358023606483,
+      "valid_win": 0.5467625899280576
+    },
+    {
+      "antecedent": [
+        "mkt_day_ret=Q3of5",
+        "range_pct=Q5of5",
+        "tod=open"
+      ],
+      "side": "short",
+      "train_confidence": 0.4362680683311432,
+      "train_lift": 1.1584071184685896,
+      "valid_count": 269,
+      "valid_mean_net": 0.01952346931432276,
+      "valid_win": 0.4684014869888476
+    },
+    {
+      "antecedent": [
+        "mkt_day_ret=Q4of5",
+        "range_pct=Q5of5",
+        "tod=open"
+      ],
+      "side": "short",
+      "train_confidence": 0.5091649694501018,
+      "train_lift": 1.3519676728624224,
+      "valid_count": 106,
+      "valid_mean_net": 0.008712545064465867,
+      "valid_win": 0.49056603773584906
+    },
+    {
+      "antecedent": [
+        "mkt_day_ret=Q4of5",
+        "range_pct=Q5of5",
+        "tod=mid"
+      ],
+      "side": "long",
+      "train_confidence": 0.4589665653495441,
+      "train_lift": 1.2300494295199964,
+      "valid_count": 88,
+      "valid_mean_net": 0.007831766278345587,
+      "valid_win": 0.5795454545454546
+    },
+    {
+      "antecedent": [
+        "mkt_day_ret=Q5of5",
+        "mom_1h=Q5of5",
+        "rel_volume=Q2of5"
+      ],
+      "side": "short",
+      "train_confidence": 0.4355400696864111,
+      "train_lift": 1.156474089504267,
+      "valid_count": 47,
+      "valid_mean_net": 0.07885242950140876,
+      "valid_win": 0.46808510638297873
+    },
+    {
+      "antecedent": [
+        "day_ret=Q3of5",
+        "rel_volume=Q2of5",
+        "tod=open"
+      ],
+      "side": "short",
+      "train_confidence": 0.4398496240601504,
+      "train_lift": 1.1679170962846253,
+      "valid_count": 114,
+      "valid_mean_net": 0.003557824905551051,
+      "valid_win": 0.4649122807017544
+    },
+    {
+      "antecedent": [
+        "mkt_day_ret=Q1of5",
+        "mom_1h=Q1of5",
+        "rel_volume=Q4of5"
+      ],
+      "side": "long",
+      "train_confidence": 0.4296875,
+      "train_lift": 1.1515803201140487,
+      "valid_count": 99,
+      "valid_mean_net": 0.0013649641396630235,
+      "valid_win": 0.494949494949495
+    },
+    {
+      "antecedent": [
+        "day_ret=Q2of5",
+        "rel_strength=Q3of5",
+        "rel_volume=Q4of5"
+      ],
+      "side": "short",
+      "train_confidence": 0.43852459016393447,
+      "train_lift": 1.1643987808061163,
+      "valid_count": 70,
+      "valid_mean_net": 0.0640680753157215,
+      "valid_win": 0.44285714285714284
+    },
+    {
+      "antecedent": [
+        "day_ret=Q4of5",
+        "rel_volume=Q4of5",
+        "tod=open"
+      ],
+      "side": "short",
+      "train_confidence": 0.44943820224719105,
+      "train_lift": 1.1933773076412575,
+      "valid_count": 78,
+      "valid_mean_net": 0.06704865391094238,
+      "valid_win": 0.5769230769230769
+    },
+    {
+      "antecedent": [
+        "mkt_day_ret=Q4of5",
+        "rel_strength=Q2of5",
+        "rel_volume=Q4of5"
+      ],
+      "side": "long",
+      "train_confidence": 0.4337349397590362,
+      "train_lift": 1.1624276265247617,
+      "valid_count": 73,
+      "valid_mean_net": 0.00418946612226961,
+      "valid_win": 0.4657534246575342
+    },
+    {
+      "antecedent": [
+        "mkt_day_ret=Q1of5",
+        "rel_strength=Q5of5",
+        "rel_volume=Q4of5"
+      ],
+      "side": "short",
+      "train_confidence": 0.4651162790697675,
+      "train_lift": 1.2350067486054874,
+      "valid_count": 121,
+      "valid_mean_net": 0.004426745928542508,
+      "valid_win": 0.4628099173553719
+    },
+    {
+      "antecedent": [
+        "day_ret=Q4of5",
+        "rel_strength=Q3of5",
+        "rel_volume=Q5of5"
+      ],
+      "side": "short",
+      "train_confidence": 0.4658119658119658,
+      "train_lift": 1.2368539809217776,
+      "valid_count": 72,
+      "valid_mean_net": 0.014641632798296063,
+      "valid_win": 0.4027777777777778
+    },
+    {
+      "antecedent": [
+        "mkt_day_ret=Q1of5",
+        "mom_1h=Q1of5",
+        "rel_strength=Q3of5"
+      ],
+      "side": "long",
+      "train_confidence": 0.44255319148936173,
+      "train_lift": 1.1860609068749104,
+      "valid_count": 41,
+      "valid_mean_net": 0.09378773194456809,
+      "valid_win": 0.6097560975609756
+    },
+    {
+      "antecedent": [
+        "day_ret=Q5of5",
+        "mom_1h=Q3of5",
+        "rel_strength=Q5of5"
+      ],
+      "side": "long",
+      "train_confidence": 0.4299287410926366,
+      "train_lift": 1.1522268562471294,
+      "valid_count": 171,
+      "valid_mean_net": 0.010752515133240829,
+      "valid_win": 0.5263157894736842
+    },
+    {
+      "antecedent": [
+        "day_ret=Q2of5",
+        "mom_1h=Q5of5",
+        "tod=mid"
+      ],
+      "side": "long",
+      "train_confidence": 0.4354243542435425,
+      "train_lift": 1.1669553274070845,
+      "valid_count": 91,
+      "valid_mean_net": 0.05492956300197279,
+      "valid_win": 0.5824175824175825
+    },
+    {
+      "antecedent": [
+        "day_ret=Q5of5",
+        "mkt_day_ret=Q4of5",
+        "mom_1h=Q5of5"
+      ],
+      "side": "long",
+      "train_confidence": 0.45325779036827196,
+      "train_lift": 1.214749675814356,
+      "valid_count": 169,
+      "valid_mean_net": 0.04916428545802564,
+      "valid_win": 0.5325443786982249
+    },
+    {
+      "antecedent": [
+        "mom_1h=Q5of5",
+        "rel_strength=Q1of5",
+        "tod=mid"
+      ],
+      "side": "short",
+      "train_confidence": 0.4679144385026738,
+      "train_lift": 1.2424366020396111,
+      "valid_count": 72,
+      "valid_mean_net": 0.02305244998688951,
+      "valid_win": 0.5416666666666666
+    },
+    {
+      "antecedent": [
+        "mkt_day_ret=Q4of5",
+        "mom_1h=Q5of5",
+        "rel_strength=Q5of5"
+      ],
+      "side": "long",
+      "train_confidence": 0.4658119658119658,
+      "train_lift": 1.2483953866535515,
+      "valid_count": 123,
+      "valid_mean_net": 0.050643844466560804,
+      "valid_win": 0.5447154471544715
+    },
+    {
+      "antecedent": [
+        "day_ret=Q1of5",
+        "mkt_day_ret=Q1of5",
+        "rel_strength=Q3of5"
+      ],
+      "side": "long",
+      "train_confidence": 0.47119341563786,
+      "train_lift": 1.2628178953678635,
+      "valid_count": 100,
+      "valid_mean_net": 0.046948139093730384,
+      "valid_win": 0.51
+    },
+    {
+      "antecedent": [
+        "day_ret=Q1of5",
+        "rel_strength=Q3of5",
+        "tod=mid"
+      ],
+      "side": "long",
+      "train_confidence": 0.47826086956521735,
+      "train_lift": 1.2817589649965062,
+      "valid_count": 75,
+      "valid_mean_net": 0.06009998339106222,
+      "valid_win": 0.5333333333333333
+    },
+    {
+      "antecedent": [
+        "day_ret=Q1of5",
+        "mkt_day_ret=Q1of5",
+        "tod=open"
+      ],
+      "side": "short",
+      "train_confidence": 0.5196078431372549,
+      "train_lift": 1.3796962647411302,
+      "valid_count": 117,
+      "valid_mean_net": 0.01626307579405201,
+      "valid_win": 0.5555555555555556
+    },
+    {
+      "antecedent": [
+        "day_ret=Q2of5",
+        "mkt_day_ret=Q5of5",
+        "rel_strength=Q1of5"
+      ],
+      "side": "long",
+      "train_confidence": 0.4852941176470588,
+      "train_lift": 1.3006083615405726,
+      "valid_count": 107,
+      "valid_mean_net": 0.01357153850257181,
+      "valid_win": 0.514018691588785
+    },
+    {
+      "antecedent": [
+        "day_ret=Q2of5",
+        "mkt_day_ret=Q5of5",
+        "tod=mid"
+      ],
+      "side": "long",
+      "train_confidence": 0.485981308411215,
+      "train_lift": 1.3024500612878689,
+      "valid_count": 95,
+      "valid_mean_net": 0.020303082247204625,
+      "valid_win": 0.5473684210526316
+    },
+    {
+      "antecedent": [
+        "day_ret=Q3of5",
+        "mkt_day_ret=Q2of5",
+        "tod=open"
+      ],
+      "side": "short",
+      "train_confidence": 0.44876325088339225,
+      "train_lift": 1.1915851332393226,
+      "valid_count": 83,
+      "valid_mean_net": 0.011277123383168644,
+      "valid_win": 0.5421686746987951
+    },
+    {
+      "antecedent": [
+        "day_ret=Q4of5",
+        "rel_strength=Q3of5",
+        "tod=open"
+      ],
+      "side": "short",
+      "train_confidence": 0.4730077120822622,
+      "train_lift": 1.2559605906126754,
+      "valid_count": 147,
+      "valid_mean_net": 0.03263124134581002,
+      "valid_win": 0.4897959183673469
+    },
+    {
+      "antecedent": [
+        "day_ret=Q4of5",
+        "mkt_day_ret=Q4of5",
+        "tod=open"
+      ],
+      "side": "short",
+      "train_confidence": 0.437299035369775,
+      "train_lift": 1.1611446086567347,
+      "valid_count": 229,
+      "valid_mean_net": 0.054162147226273966,
+      "valid_win": 0.5545851528384279
+    },
+    {
+      "antecedent": [
+        "day_ret=Q5of5",
+        "mkt_day_ret=Q5of5",
+        "tod=open"
+      ],
+      "side": "short",
+      "train_confidence": 0.48214285714285715,
+      "train_lift": 1.2802168170812238,
+      "valid_count": 44,
+      "valid_mean_net": 0.055559951281188937,
+      "valid_win": 0.6136363636363636
+    },
+    {
+      "antecedent": [
+        "mkt_day_ret=Q1of5",
+        "rel_strength=Q3of5",
+        "tod=mid"
+      ],
+      "side": "long",
+      "train_confidence": 0.4490196078431372,
+      "train_lift": 1.203391170879964,
+      "valid_count": 108,
+      "valid_mean_net": 0.054163242292584485,
+      "valid_win": 0.5555555555555556
+    },
+    {
+      "antecedent": [
+        "mkt_day_ret=Q4of5",
+        "rel_strength=Q3of5",
+        "tod=open"
+      ],
+      "side": "short",
+      "train_confidence": 0.45945945945945943,
+      "train_lift": 1.2199863962575825,
+      "valid_count": 143,
+      "valid_mean_net": 0.055108748804762374,
+      "valid_win": 0.5104895104895105
+    },
+    {
+      "antecedent": [
+        "mkt_day_ret=Q4of5",
+        "rel_strength=Q4of5",
+        "tod=open"
+      ],
+      "side": "short",
+      "train_confidence": 0.4367816091954023,
+      "train_lift": 1.1597707052996358,
+      "valid_count": 108,
+      "valid_mean_net": 0.020960164123922733,
+      "valid_win": 0.5833333333333334
+    }
+  ],
+  "settings": {
+    "move_threshold": 0.1,
+    "cost_pct": 0.03,
+    "use_symbol_items": false,
+    "top_k": 2,
+    "trained_at": "2026-11-20T12:29:56"
+  }
+}

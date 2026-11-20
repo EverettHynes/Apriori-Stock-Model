@@ -1,0 +1,31 @@
+VALIDATION RESULTS
+MAE: 0.21795126819877955
+RMSE: 0.2954699008179251
+R2: -0.0057391371394286406
+
+TEST RESULTS
+MAE: 0.21481248579024645
+RMSE: 0.951548936015236
+R2: -14.381890620837892
+
+MODEL COEFFICIENTS
+current_close: 0.005281
+volume: -0.007765
+recent_return_pct: -0.005099
+range_pct: 0.024667
+Intercept: -0.0029579584324109184
+
+SAMPLE PREDICTIONS
+ Actual Return  Predicted Return
+      0.277878          0.011631
+      0.198506         -0.006017
+     -0.122430         -0.003634
+     -0.136646         -0.005899
+      0.071961         -0.002245
+      0.010788          0.001094
+      0.215928         -0.002237
+      0.097255         -0.007936
+      0.187475          0.003645
+      0.104425         -0.005502
+
+Model training and evaluation complete!
