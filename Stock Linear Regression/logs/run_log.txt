@@ -1,1 +1,3 @@
 2026-11-20 21:39:08Z | ERROR: ALPACA_API_KEY / ALPACA_SECRET_KEY are not set. Add them as GitHub repo secrets (or environment variables locally).
+2026-11-20 21:44:55Z | ===== RUN START 2026-11-20 21:44Z | dry_run=True | symbols=['AAPL', 'SLB', 'HAL', 'COP', 'PSX'] =====
+2026-11-20 21:44:56Z | Market is closed (next open 2026-11-23 09:30:00-05:00). No trading this cycle.
