@@ -29,3 +29,14 @@
 2026-12-01 10:09:28Z | Market is closed (next open 2026-12-01 09:30:00-05:00). No trading this cycle.
 2026-12-02 12:38:26Z | ===== RUN START 2026-12-02 12:38Z | dry_run=False | symbols=['AAPL', 'SLB', 'HAL', 'COP', 'PSX'] =====
 2026-12-02 12:38:26Z | Market is closed (next open 2026-12-02 09:30:00-05:00). No trading this cycle.
+2026-12-02 17:00:05Z | ===== RUN START 2026-12-02 17:00Z | dry_run=False | symbols=['AAPL', 'SLB', 'HAL', 'COP', 'PSX'] =====
+2026-12-02 17:00:06Z | Account status=AccountStatus.ACTIVE equity=$100,000.00 shorting_enabled=True
+2026-12-02 17:00:06Z | Latest completed bar starts 16:55Z (5 min ago); 5 of 5 symbols have it
+2026-12-02 17:00:06Z |    AAPL  close=  351.39 -> -     | no rule matched (closest matched 2/3 conditions)
+2026-12-02 17:00:06Z |    COP   close=  141.88 -> -     | no rule matched (closest matched 2/3 conditions)
+2026-12-02 17:00:06Z |    HAL   close=   32.56 -> BUY   | 2 long rule(s) matched; best: IF day_ret=Q1of5 & range_pct=Q3of5 & rel_strength=Q1of5
+2026-12-02 17:00:06Z |    PSX   close=  252.76 -> BUY   | 5 long rule(s) matched; best: IF day_ret=Q1of5 & rel_strength=Q3of5 & tod=mid
+2026-12-02 17:00:06Z |    SLB   close=   49.29 -> BUY   | 5 long rule(s) matched; best: IF day_ret=Q1of5 & rel_strength=Q3of5 & tod=mid
+2026-12-02 17:00:09Z | OPENED BUY 3 PSX @ 252.87   (5 long rule(s) matched; best: IF day_ret=Q1of5 & rel_strength=Q3of5 & tod=mid)
+2026-12-02 17:00:12Z | OPENED BUY 20 SLB @ 49.32   (5 long rule(s) matched; best: IF day_ret=Q1of5 & rel_strength=Q3of5 & tod=mid)
+2026-12-02 17:00:12Z | ===== RUN COMPLETE =====

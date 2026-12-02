@@ -1,0 +1,24 @@
+{
+  "positions": [
+    {
+      "symbol": "PSX",
+      "side": "BUY",
+      "qty": 3,
+      "entry_time": "2026-12-02 17:00:05",
+      "entry_price": 252.87,
+      "order_id": "2d0ebc96-ae84-4bb9-adaf-7f7ab0c1cbcd",
+      "score": 0.028743470317464537,
+      "rule": "5 long rule(s) matched; best: IF day_ret=Q1of5 & rel_strength=Q3of5 & tod=mid"
+    },
+    {
+      "symbol": "SLB",
+      "side": "BUY",
+      "qty": 20,
+      "entry_time": "2026-12-02 17:00:05",
+      "entry_price": 49.32,
+      "order_id": "85cd1aa2-4070-4ca2-8888-9f933334bac7",
+      "score": 0.028743470317464537,
+      "rule": "5 long rule(s) matched; best: IF day_ret=Q1of5 & rel_strength=Q3of5 & tod=mid"
+    }
+  ]
+}
