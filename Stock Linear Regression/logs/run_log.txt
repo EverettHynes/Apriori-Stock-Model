@@ -40,3 +40,14 @@
 2026-12-02 17:00:09Z | OPENED BUY 3 PSX @ 252.87   (5 long rule(s) matched; best: IF day_ret=Q1of5 & rel_strength=Q3of5 & tod=mid)
 2026-12-02 17:00:12Z | OPENED BUY 20 SLB @ 49.32   (5 long rule(s) matched; best: IF day_ret=Q1of5 & rel_strength=Q3of5 & tod=mid)
 2026-12-02 17:00:12Z | ===== RUN COMPLETE =====
+2026-12-03 16:49:17Z | ===== RUN START 2026-12-03 16:49Z | dry_run=False | symbols=['AAPL', 'SLB', 'HAL', 'COP', 'PSX'] =====
+2026-12-03 16:49:17Z | Account status=AccountStatus.ACTIVE equity=$99,990.51 shorting_enabled=True
+2026-12-03 16:49:19Z | CLOSED BUY 3 PSX  entry 252.87 -> exit 252.60   P&L -0.81 USD (-0.107%)
+2026-12-03 16:49:23Z | CLOSED BUY 20 SLB  entry 49.32 -> exit 48.86   P&L -9.20 USD (-0.933%)
+2026-12-03 16:49:23Z | Latest completed bar starts 16:40Z (9 min ago); 5 of 5 symbols have it
+2026-12-03 16:49:23Z |    AAPL  close=  345.35 -> -     | no rule matched (closest matched 2/3 conditions)
+2026-12-03 16:49:23Z |    COP   close=  137.96 -> -     | no rule matched (closest matched 2/3 conditions)
+2026-12-03 16:49:23Z |    HAL   close=   31.84 -> -     | no rule matched (closest matched 2/3 conditions)
+2026-12-03 16:49:23Z |    PSX   close=  252.78 -> -     | no rule matched (closest matched 2/3 conditions)
+2026-12-03 16:49:23Z |    SLB   close=   48.84 -> -     | no rule matched (closest matched 2/3 conditions)
+2026-12-03 16:49:23Z | NO TRADES this cycle: no stock matched a profitable rule (reasons listed above).
