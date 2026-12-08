@@ -37,7 +37,7 @@ import pandas as pd
 import train_apriori_trader as tat   # same feature + scoring code as training
 
 HERE = Path(__file__).resolve().parent
-MODEL_PATH = HERE / "apriori_model.json"
+MODEL_PATH = HERE / "run_output" / "train_20261120_122951" / "model.json"
 STATE_PATH = HERE / "state" / "open_positions.json"
 LOG_DIR = HERE / "logs"
 TRADE_LOG = LOG_DIR / "trade_log.csv"
