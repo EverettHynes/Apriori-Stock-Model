@@ -83,3 +83,14 @@
 2026-12-12 11:28:05Z | Market is closed (next open 2026-12-14 09:30:00-05:00). No trading this cycle.
 2026-12-15 11:38:50Z | ===== RUN START 2026-12-15 11:38Z | dry_run=False | symbols=['AAPL', 'SLB', 'HAL', 'COP', 'PSX'] =====
 2026-12-15 11:38:50Z | Market is closed (next open 2026-12-15 09:30:00-05:00). No trading this cycle.
+2026-12-15 15:40:06Z | ===== RUN START 2026-12-15 15:40Z | dry_run=False | symbols=['AAPL', 'SLB', 'HAL', 'COP', 'PSX'] =====
+2026-12-15 15:40:06Z | Account status=AccountStatus.ACTIVE equity=$99,989.93 shorting_enabled=True
+2026-12-15 15:40:06Z | Latest completed bar starts 15:35Z (5 min ago); 5 of 5 symbols have it
+2026-12-15 15:40:06Z |    AAPL  close=  329.04 -> -     | no rule matched (closest matched 2/3 conditions); features unavailable: mom_1h
+2026-12-15 15:40:06Z |    COP   close=  125.15 -> SHORT | 1 short rule(s) matched; best: IF day_ret=Q3of5 & mkt_day_ret=Q2of5 & tod=open
+2026-12-15 15:40:06Z |    HAL   close=   26.77 -> -     | no rule matched (closest matched 2/3 conditions); features unavailable: mom_1h
+2026-12-15 15:40:06Z |    PSX   close=  230.44 -> SHORT | 2 short rule(s) matched; best: IF day_ret=Q1of5 & recent_return_pct=Q1of5 & tod=open
+2026-12-15 15:40:06Z |    SLB   close=   42.17 -> -     | no rule matched (closest matched 2/3 conditions); features unavailable: mom_1h
+2026-12-15 15:40:09Z | OPENED SHORT 4 PSX @ 230.25   (2 short rule(s) matched; best: IF day_ret=Q1of5 & recent_return_pct=Q1of5 & tod=open)
+2026-12-15 15:40:12Z | OPENED SHORT 7 COP @ 125.08   (1 short rule(s) matched; best: IF day_ret=Q3of5 & mkt_day_ret=Q2of5 & tod=open)
+2026-12-15 15:40:12Z | ===== RUN COMPLETE =====

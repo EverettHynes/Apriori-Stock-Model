@@ -1,3 +1,24 @@
 {
-  "positions": []
+  "positions": [
+    {
+      "symbol": "PSX",
+      "side": "SHORT",
+      "qty": 4,
+      "entry_time": "2026-12-15 15:40:06",
+      "entry_price": 230.25,
+      "order_id": "d5f83093-79ab-422e-8fd2-957503d23cd2",
+      "score": 0.03162551923253987,
+      "rule": "2 short rule(s) matched; best: IF day_ret=Q1of5 & recent_return_pct=Q1of5 & tod=open"
+    },
+    {
+      "symbol": "COP",
+      "side": "SHORT",
+      "qty": 7,
+      "entry_time": "2026-12-15 15:40:06",
+      "entry_price": 125.08,
+      "order_id": "e5439f92-70e9-4cca-b1a5-d93c41d417fa",
+      "score": 0.00506075855004388,
+      "rule": "1 short rule(s) matched; best: IF day_ret=Q3of5 & mkt_day_ret=Q2of5 & tod=open"
+    }
+  ]
 }
