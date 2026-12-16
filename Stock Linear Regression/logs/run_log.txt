@@ -94,3 +94,5 @@
 2026-12-15 15:40:09Z | OPENED SHORT 4 PSX @ 230.25   (2 short rule(s) matched; best: IF day_ret=Q1of5 & recent_return_pct=Q1of5 & tod=open)
 2026-12-15 15:40:12Z | OPENED SHORT 7 COP @ 125.08   (1 short rule(s) matched; best: IF day_ret=Q3of5 & mkt_day_ret=Q2of5 & tod=open)
 2026-12-15 15:40:12Z | ===== RUN COMPLETE =====
+2026-12-16 07:08:03Z | ===== RUN START 2026-12-16 07:08Z | dry_run=False | symbols=['AAPL', 'SLB', 'HAL', 'COP', 'PSX'] =====
+2026-12-16 07:08:03Z | Market is closed (next open 2026-12-16 09:30:00-05:00). No trading this cycle. NOTE: 2 position(s) still open from earlier.
