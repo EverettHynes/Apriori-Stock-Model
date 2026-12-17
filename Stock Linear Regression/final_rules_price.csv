@@ -1,0 +1,5 @@
+horizon,if,then,conf,n
+5d,day=up & dow=tue & ma50=below,out=down,0.555,1026
+5d,day=up & spy=down,out=down,0.551,1050
+1d,dow=tue & ma50=below & trend5=down,out=down,0.542,1124
+5d,dow=mon & ma50=below & trend5=down,out=down,0.54,1086

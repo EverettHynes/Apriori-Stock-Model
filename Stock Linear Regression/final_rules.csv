@@ -1,0 +1,25 @@
+horizon,if,then,conf,lift,n
+5d,pub=Seeking Alpha & when=open_hour,out_5d=up,0.72,1.43,39
+1d,pub=Seeking Alpha & when=open_hour,out_1d=up,0.7,1.32,40
+5d,pub=Stock Titan & when=open_hour,out_5d=down,0.64,1.28,55
+1d,pub=The Motley Fool & when=midday,out_1d=down,0.6,1.27,102
+5d,pub=other & topic=analyst,out_5d=up,0.62,1.24,93
+5d,pub=Stock Titan & sent=neutral,out_5d=down,0.61,1.23,108
+1d,pub=TipRanks & sent=neg,out_1d=up,0.65,1.23,43
+5d,pub=Stock Titan,out_5d=down,0.61,1.22,114
+5d,pub=Stock Titan & when=midday,out_5d=down,0.59,1.19,49
+5d,pub=Yahoo Finance & when=open_hour,out_5d=up,0.6,1.18,104
+5d,topic=earnings & when=open_hour,out_5d=down,0.59,1.18,80
+1d,topic=mna,out_1d=up,0.63,1.18,51
+5d,topic=analyst & when=midday,out_5d=up,0.59,1.18,71
+5d,pub=Stock Titan & topic=other,out_5d=down,0.58,1.18,89
+1d,sent=neg & when=midday,out_1d=up,0.62,1.17,131
+5d,topic=product,out_5d=down,0.58,1.17,43
+5d,topic=mna,out_5d=up,0.59,1.17,51
+5d,sent=pos & when=open_hour,out_5d=up,0.59,1.17,116
+5d,pub=TipRanks & sent=neutral,out_5d=down,0.58,1.17,79
+5d,pub=TipRanks & when=open_hour,out_5d=down,0.58,1.17,48
+5d,sent=neutral & topic=analyst,out_5d=up,0.58,1.16,89
+5d,pub=Yahoo Finance & sent=pos,out_5d=up,0.58,1.16,43
+5d,sent=neg & when=open_hour,out_5d=up,0.58,1.16,65
+5d,pub=Seeking Alpha & sent=neutral,out_5d=up,0.58,1.15,93
