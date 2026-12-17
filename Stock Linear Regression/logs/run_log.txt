@@ -113,3 +113,5 @@
 2026-12-17 19:14:27Z |    PSX   close=  241.00 -> -     | no rule matched (closest matched 2/3 conditions)
 2026-12-17 19:14:27Z |    SLB   close=   43.18 -> -     | no rule matched (closest matched 2/3 conditions)
 2026-12-17 19:14:27Z | NO TRADES this cycle: no stock matched a profitable rule (reasons listed above).
+2026-12-17 23:48:10Z | ===== RUN START 2026-12-17 23:48Z | dry_run=False | symbols=['AAPL', 'SLB', 'HAL', 'COP', 'PSX'] =====
+2026-12-17 23:48:11Z | Market is closed (next open 2026-12-18 09:30:00-05:00). No trading this cycle.
