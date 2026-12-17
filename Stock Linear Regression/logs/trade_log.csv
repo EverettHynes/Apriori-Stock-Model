@@ -1,3 +1,5 @@
 entry_time,exit_time,symbol,side,qty,entry_price,exit_price,pnl_usd,pnl_pct,score,rule
 2026-12-02 17:00:05,2026-12-03 16:49:17,PSX,BUY,3,252.87,252.6,-0.81,-0.1068,0.028743470317464537,5 long rule(s) matched; best: IF day_ret=Q1of5 & rel_strength=Q3of5 & tod=mid
 2026-12-02 17:00:05,2026-12-03 16:49:17,SLB,BUY,20,49.32,48.86,-9.2,-0.9327,0.028743470317464537,5 long rule(s) matched; best: IF day_ret=Q1of5 & rel_strength=Q3of5 & tod=mid
+2026-12-15 15:40:06,2026-12-17 19:14:19,PSX,SHORT,4,230.25,241.1375,-43.55,-4.7286,0.03162551923253987,2 short rule(s) matched; best: IF day_ret=Q1of5 & recent_return_pct=Q1of5 & tod=open
+2026-12-15 15:40:06,2026-12-17 19:14:19,COP,SHORT,7,125.08,126.71,-11.41,-1.3032,0.00506075855004388,1 short rule(s) matched; best: IF day_ret=Q3of5 & mkt_day_ret=Q2of5 & tod=open
