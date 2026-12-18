@@ -117,3 +117,12 @@
 2026-12-17 23:48:11Z | Market is closed (next open 2026-12-18 09:30:00-05:00). No trading this cycle.
 2026-12-18 00:58:13Z | ===== RUN START 2026-12-18 00:58Z | dry_run=False | symbols=['AAPL', 'SLB', 'HAL', 'COP', 'PSX'] =====
 2026-12-18 00:58:14Z | Market is closed (next open 2026-12-18 09:30:00-05:00). No trading this cycle.
+2026-12-18 19:12:49Z | ===== RUN START 2026-12-18 19:12Z | dry_run=False | symbols=['AAPL', 'SLB', 'HAL', 'COP', 'PSX'] =====
+2026-12-18 19:12:50Z | Account status=AccountStatus.ACTIVE equity=$99,934.91 shorting_enabled=True
+2026-12-18 19:12:50Z | Latest completed bar starts 19:05Z (8 min ago); 5 of 5 symbols have it
+2026-12-18 19:12:50Z |    AAPL  close=  337.80 -> -     | no rule matched (closest matched 2/3 conditions)
+2026-12-18 19:12:50Z |    COP   close=  129.16 -> -     | no rule matched (closest matched 2/3 conditions)
+2026-12-18 19:12:50Z |    HAL   close=   29.45 -> -     | no rule matched (closest matched 2/3 conditions)
+2026-12-18 19:12:50Z |    PSX   close=  246.19 -> -     | no rule matched (closest matched 2/3 conditions)
+2026-12-18 19:12:50Z |    SLB   close=   44.62 -> -     | no rule matched (closest matched 2/3 conditions)
+2026-12-18 19:12:50Z | NO TRADES this cycle: no stock matched a profitable rule (reasons listed above).
